@@ -1,4 +1,4 @@
-// php-cs-fixer-action-src-hash 13d302e0e6cf954128e726691fa5770ea0ff3df2b222131f21b9d9f86595246f
+// php-cs-fixer-action-src-hash 5e1b0601a7870e214afadcf5154bff49334d1dd94eafa6263fecb62c6de2911e
 require('./sourcemap-register.js');/******/ (() => { // webpackBootstrap
 /******/ 	var __webpack_modules__ = ({
 
@@ -101431,7 +101431,7 @@ runtimeDir, options = {}) {
 // SPDX-License-Identifier: MIT
 
 /** Default php-cs-fixer release tag when consumers omit `php-cs-fixer-version` (keep in sync with action.yml). */
-const DEFAULT_PHP_CS_FIXER_VERSION = 'v3.95.27';
+const DEFAULT_PHP_CS_FIXER_VERSION = 'v3.95.33';
 /** Default php-cs-fixer-rules ref when consumers omit `rules-version` (keep in sync with action.yml). */
 const DEFAULT_RULES_VERSION = 'v1.0.1';
 /** Default --allow-risky value (keep in sync with action.yml; yes for backward compatibility). */
